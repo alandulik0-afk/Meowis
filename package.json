@@ -1,0 +1,20 @@
+{
+  "name": "meowis-ai",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "setup-owner": "node setup-owner.js",
+    "test": "node --test test/auth-and-access.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "openai": "^7.65.0"
+  }
+}
